@@ -4,6 +4,8 @@ A clipboard history for macOS that lives in your menu bar. Everything you copy i
 
 No account, no network, no Xcode needed to build. About 900 lines of Swift.
 
+![The history panel, opened with ⌃⌥V (sample data)](docs/screenshot.png)
+
 ## The shortcut
 
 **⌃⌥V opens the history.** That is the default.
